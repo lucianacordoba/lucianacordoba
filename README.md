@@ -1,6 +1,6 @@
 # Hi 👋, I'm Luciana Córdoba
 
-Senior Data Analyst | Business Intelligence | Data Visualization — Argentina
+Semi Senior Data Analyst | Business Intelligence | Data Visualization — Argentina
 
 Results-driven Data Analyst with 4+ years of hands-on experience turning complex data into clear, actionable business decisions. I started my career at Coderhouse, earning my Data Analyst certification, and I'm currently deepening my expertise through a postgraduate diploma in Data Science.
 
