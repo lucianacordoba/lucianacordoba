@@ -23,16 +23,20 @@ Results-driven Data Analyst with 4+ years of hands-on experience turning complex
 ### 🚀 Featured Projects
 
 - **🤖 Predictive Risk Model for Software Delivery**
-  Mined and analyzed historical Jira changelogs (90+ features, 120+ bugs) to build a predictive risk model using Jira Rovo Agents, JQL, and automated alert triggers — improving delivery predictability for the engineering team.
-  [View Repository](https://github.com/lucianacordoba/project-1)
+  Mined and analyzed a 210-ticket Jira changelog to uncover a compound delay pattern and fit a regression model confirming testing time scales ~0.8x per QA rejection, with automated flags for high-risk tickets.
+  [View Repository](https://github.com/lucianacordoba/jira-risk-model)
 
 - **🏠 Real Estate Market Analysis**
-  Delivered statistical market analysis (median vs. average, outlier detection) for Metrafy, a real estate market intelligence company, improving the accuracy of neighborhood-level pricing insights.
-  [View Repository](https://github.com/lucianacordoba/project-2)
+  Analyzed 475 real estate listings across 7 Buenos Aires neighborhoods to quantify how premium listings distort average pricing — in Palermo, 12 premium units inflate the mean price/m² by ~25%.
+  [View Repository](https://github.com/lucianacordoba/real-estate-market-analysis)
 
-- **📊 [Project Name]**
-  Short description: the problem you solved, what you built, and the measurable result you delivered.
-  [View Repository](https://github.com/lucianacordoba/project-3)
+- **🏦 Customer Churn & Credit Risk Analysis**
+  Modeled a retail bank's customer base as a relational database (SQLite) and used SQL — including a CTE with window functions — to find that churned customers show a 55% drop in transactions before closing their account.
+  [View Repository](https://github.com/lucianacordoba/bank-churn-risk-analysis)
+
+- **🌎 Global Retail Sales Performance Analysis**
+  Analyzed 3,600 multi-currency orders across 5 regions for a global retail chain, normalizing revenue to USD and quantifying holiday seasonality (+93%) and stockout-driven revenue loss.
+  [View Repository](https://github.com/lucianacordoba/global-retail-analysis)
 
 ### Connect with me:
 
@@ -46,18 +50,3 @@ Results-driven Data Analyst with 4+ years of hands-on experience turning complex
 [![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](https://powerbi.microsoft.com/)
 [![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)](https://www.tableau.com/)
 [![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/)
-
-<!--
-**lucianacordoba/lucianacordoba** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
