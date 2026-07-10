@@ -12,7 +12,7 @@ Results-driven Data Analyst with 4+ years of hands-on experience turning complex
 - Business Analytics & Database Development
 
 🚀 Areas of interest:
-- Applying AI and automation to analytics workflows (e.g. predictive models built from Jira data)
+- Applying AI and automation to analytics workflows (e.g. predictive models built from Jira data, and AI agents built with Atlassian Rovo + Gemini)
 - Agile methodologies (Scrum) applied to data projects
 - Data Science
 
@@ -37,6 +37,10 @@ Results-driven Data Analyst with 4+ years of hands-on experience turning complex
 - **🌎 Global Retail Sales Performance Analysis**
   Analyzed 3,600 multi-currency orders across 5 regions for a global retail chain, normalizing revenue to USD and quantifying holiday seasonality (+93%) and stockout-driven revenue loss.
   [View Repository](https://github.com/lucianacordoba/global-retail-analysis)
+
+- **🧠 AI Sprint Risk & Reporting Agent**
+  Designed and configured three AI agents (Atlassian Rovo + Gemini) for a US-based software company's mobile team, built on a Python risk model that recovered an empirical formula: testing time compounds ~0.75x per QA rejection, powering bilingual risk alerts and automated executive reports.
+  [View Repository](https://github.com/lucianacordoba/ai-sprint-risk-agent)
 
 ### Connect with me:
 
