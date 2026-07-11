@@ -23,23 +23,23 @@ Results-driven Data Analyst with 4+ years of hands-on experience turning complex
 ### 🚀 Featured Projects
 
 - **🤖 Predictive Risk Model for Software Delivery**
-  Mined and analyzed a 210-ticket Jira changelog to uncover a compound delay pattern and fit a regression model confirming testing time scales ~0.8x per QA rejection, with automated flags for high-risk tickets.
+  Mined a 210-ticket Jira changelog looking for a delay pattern, then fit a regression that recovered an empirical rule: testing time scales about 0.8x for every QA rejection, with a simple flag to catch high-risk tickets early.
   [View Repository](https://github.com/lucianacordoba/jira-risk-model)
 
 - **🏠 Real Estate Market Analysis**
-  Analyzed 475 real estate listings across 7 Buenos Aires neighborhoods to quantify how premium listings distort average pricing — in Palermo, 12 premium units inflate the mean price/m² by ~25%.
+  Looked at 475 listings across 7 Buenos Aires neighborhoods to check whether the average price per m² actually reflects what a typical buyer pays — in Palermo, 12 premium units inflate the mean by close to 25%.
   [View Repository](https://github.com/lucianacordoba/real-estate-market-analysis)
 
 - **🏦 Customer Churn & Credit Risk Analysis**
-  Modeled a retail bank's customer base as a relational database (SQLite) and used SQL — including a CTE with window functions — to find that churned customers show a 55% drop in transactions before closing their account.
+  Modeled a retail bank's customers as a relational database in SQLite and used real SQL, including a CTE with a window function, to find that churned customers show a 55% drop in transactions before closing their account.
   [View Repository](https://github.com/lucianacordoba/bank-churn-risk-analysis)
 
 - **🌎 Global Retail Sales Performance Analysis**
-  Analyzed 3,600 multi-currency orders across 5 regions for a global retail chain, normalizing revenue to USD and quantifying holiday seasonality (+93%) and stockout-driven revenue loss.
+  Analyzed 3,600 multi-currency orders across 5 regions for a global retail chain, normalizing revenue to USD before measuring holiday seasonality (+93%) and stockout-driven revenue loss.
   [View Repository](https://github.com/lucianacordoba/global-retail-analysis)
 
 - **🧠 AI Sprint Risk & Reporting Agent**
-  Designed and configured three AI agents (Atlassian Rovo + Gemini) for a US-based software company's mobile team, built on a Python risk model that recovered an empirical formula: testing time compounds ~0.75x per QA rejection, powering bilingual risk alerts and automated executive reports.
+  Designed and configured three AI agents (Atlassian Rovo + Gemini) for a US-based software company's mobile team, built on a Python risk model that recovered an empirical formula: testing time compounds about 0.75x per QA rejection.
   [View Repository](https://github.com/lucianacordoba/ai-sprint-risk-agent)
 
 ### Connect with me:
